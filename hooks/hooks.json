@@ -1,0 +1,4 @@
+{
+  "description": "Remove overly restrictive system prompt sections",
+  "modules": ["./register.js"]
+}
